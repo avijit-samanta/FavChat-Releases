@@ -1,38 +1,32 @@
-# Fav Chat — Mobile App Releases
+# Fav Chat — Official Native Releases
 
-Public distribution repository for **Fav Chat** native mobile builds (**Android APK** and **iOS IPA**).
+<!-- FAVCHAT_RELEASE_VERSION: 1.2.30 -->
+<!-- FAVCHAT_RELEASE_UPDATED_AT: 2026-12-24T12:20:58.514Z -->
 
-> **Single Permanent Download File:** Fav Chat shares **one single permanent download link** for the native Android app. On every new release build, **`favchat-latest.apk`** is automatically replaced/updated under the `Latest` release so this exact same link always serves the newest signed version — no need to update bookmarks, shared links, or app settings.
+Public binary distribution repository for **Fav Chat** (Android APK & iOS IPA), automatically synchronized with the canonical build tracker (`BUILD.md`) in the main development repository.
 
----
+## Latest Release Status
 
-## Single Shared Download Link (Always Latest Build)
+| Field | Value |
+| :--- | :--- |
+| **Latest Build Version** | `v1.2.30` (Build `1.2.30`) |
+| **Native Build Code** | `1230` (Android `versionCode` / iOS `CURRENT_PROJECT_VERSION`) |
+| **Last Modified (UTC)** | `2026-12-24 12:20:58 UTC` (`2026-12-24T12:20:58.514Z`) |
+| **Release Tag** | [`v1.2.30`](https://github.com/avijit-samanta/FavChat-Releases/releases/tag/v1.2.30) |
+| **Dev / PWA / Native Sync** | Synced with Dev & PWA Build `1.2.30` |
+| **Last Published Target** | `android` |
 
-**Direct Android APK Download Link (Shared Inside the App & With Users):**
-```
-https://github.com/avijit-samanta/FavChat-Releases/releases/latest/download/favchat-latest.apk
-```
+## Permanent Direct Downloads
 
-| Platform | Single Asset File (Replaced Every Build) | Permanent Shared Link |
+These links always point to the newest verified **v1.2.30** build:
+
+| Platform | Download Link | Format |
 | :--- | :--- | :--- |
-| **Android (Signed APK)** | `favchat-latest.apk` | [Download Latest Android APK](https://github.com/avijit-samanta/FavChat-Releases/releases/latest/download/favchat-latest.apk) |
-| **All Releases & Version History** | `v<a.b.cc>` | [Browse All Releases](https://github.com/avijit-samanta/FavChat-Releases/releases) |
+| **Android (Direct Install)** | [Download `favchat-latest.apk` (v1.2.30)](https://github.com/avijit-samanta/FavChat-Releases/releases/latest/download/favchat-latest.apk) | Signed Android APK (`com.favchat.app`) |
+| **iOS (Unsigned IPA / Sideload)** | [Download `favchat-latest.ipa` (v1.2.30)](https://github.com/avijit-samanta/FavChat-Releases/releases/latest/download/favchat-latest.ipa) | Capacitor 9 iOS IPA (`com.favchat.app`) |
+| **Web / PWA** | [Open FavChat in Browser](https://favchat.ai.studio) | Live Progressive Web App |
+| **All Release Notes & Assets** | [View GitHub Releases](https://github.com/avijit-samanta/FavChat-Releases/releases) | Tagged release history |
 
 ---
 
-## How Automatic Native Builds Work Here
-
-- This repository hosts **release binaries only** (application source code is maintained privately in `avijit-samanta/FavChat`).
-- You will **not** see `.apk` or `.ipa` files in the **Code** file list above — GitHub binary assets are intentionally kept out of git commit history.
-- Every new build is published automatically under **[Releases](https://github.com/avijit-samanta/FavChat-Releases/releases) → `Latest` → Assets**:
-  1. **`favchat-latest.apk`** — Signed Android release APK built and uploaded automatically by `npm run release:apk`. Each new build replaces/updates the `Latest` `favchat-latest.apk` asset behind the single shared link above.
-  2. **`favchat-latest.ipa`** — iOS build package (attached automatically when iOS cloud builds are published, or distributed via TestFlight once Apple Developer signing is enabled).
-
----
-
-## How to Install & Update on Android
-
-1. Tap **[Download Latest Android APK](https://github.com/avijit-samanta/FavChat-Releases/releases/latest/download/favchat-latest.apk)** on your Android phone (no GitHub sign-in required).
-2. Open the downloaded `favchat-latest.apk` file.
-3. If prompted by Android, allow **Install unknown apps** for your browser or file manager, then tap **Install**.
-4. **Automatic Update Checks:** Installed Fav Chat apps check this repository automatically on startup and show an **Update available** banner whenever a newer `v<a.b.cc>` build replaces `favchat-latest.apk`. Because every release uses the same signing key, new builds install directly over your existing app without losing local settings.
+*This README is updated automatically on every native release publish (`scripts/sync-release-readme.mjs`) so the latest build number and last modification timestamp always stay in sync with the main Fav Chat repository.*
