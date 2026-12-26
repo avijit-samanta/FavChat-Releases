@@ -1,7 +1,7 @@
 # Fav Chat — Official Native Releases
 
 <!-- FAVCHAT_RELEASE_VERSION: 1.3.05 -->
-<!-- FAVCHAT_RELEASE_UPDATED_AT: 2026-12-26T12:15:40Z -->
+<!-- FAVCHAT_RELEASE_UPDATED_AT: 2026-12-26T12:41:57Z -->
 
 Public binary distribution repository for **Fav Chat** (Android APK & iOS IPA), automatically synchronized with the canonical build tracker (`BUILD.md`) in the main development repository.
 
@@ -11,9 +11,9 @@ Public binary distribution repository for **Fav Chat** (Android APK & iOS IPA), 
 | :--- | :--- |
 | **Latest Build Version** | `v1.3.05` (Build `1.3.05`) |
 | **Native Build Code** | `1305` (Android `versionCode` / iOS `CURRENT_PROJECT_VERSION`) |
-| **Last Modified (UTC)** | `2026-12-26 12:15:40 UTC` (`2026-12-26T12:15:40Z`) |
+| **Last Modified (UTC)** | `2026-12-26 12:41:57 UTC` (`2026-12-26T12:41:57Z`) |
 | **Release Tag** | [`v1.3.05`](https://github.com/avijit-samanta/FavChat-Releases/releases/tag/v1.3.05) |
-| **Dev / PWA / Native Sync** | Synced with Dev & PWA Build `1.3.05` (commit `f175efafe942`) |
+| **Dev / PWA / Native Sync** | Synced with Dev & PWA Build `1.3.05` (commit `ba9cd4d9bb5b`) |
 | **Last Published Target** | `android+ios` |
 
 ## Permanent Direct Downloads
