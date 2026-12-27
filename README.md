@@ -1,7 +1,7 @@
 # Fav Chat — Official Native Releases
 
-<!-- FAVCHAT_RELEASE_VERSION: 1.3.33 -->
-<!-- FAVCHAT_RELEASE_UPDATED_AT: 2026-12-28T03:15:52+05:30 -->
+<!-- FAVCHAT_RELEASE_VERSION: 1.3.34 -->
+<!-- FAVCHAT_RELEASE_UPDATED_AT: 2026-12-28T04:12:00+05:30 -->
 
 Public binary distribution repository for **Fav Chat** (Android APK & iOS IPA), automatically synchronized with the canonical build tracker (`BUILD.md`) in the main development repository.
 
@@ -9,21 +9,21 @@ Public binary distribution repository for **Fav Chat** (Android APK & iOS IPA), 
 
 | Field | Value |
 | :--- | :--- |
-| **Latest Build Version** | `v1.3.33` (Build `1.3.33`) |
-| **Native Build Code** | `1333` (Android `versionCode` / iOS `CURRENT_PROJECT_VERSION`) |
-| **Last Modified (IST)** | `2026-12-28 03:15:52 IST` (`2026-12-28T03:15:52+05:30`) |
-| **Release Tag** | [`v1.3.33`](https://github.com/avijit-samanta/FavChat-Releases/releases/tag/v1.3.33) |
-| **Dev / PWA / Native Sync** | Synced with Dev & PWA Build `1.3.33` (commit `ca69be689323`) |
+| **Latest Build Version** | `v1.3.34` (Build `1.3.34`) |
+| **Native Build Code** | `1334` (Android `versionCode` / iOS `CURRENT_PROJECT_VERSION`) |
+| **Last Modified (IST)** | `2026-12-28 04:12:00 IST` (`2026-12-28T04:12:00+05:30`) |
+| **Release Tag** | [`v1.3.34`](https://github.com/avijit-samanta/FavChat-Releases/releases/tag/v1.3.34) |
+| **Dev / PWA / Native Sync** | Synced with Dev & PWA Build `1.3.34` (commit `0190eaabdb39`) |
 | **Last Published Target** | `android+ios` |
 
 ## Permanent Direct Downloads
 
-These links always point to the newest verified **v1.3.33** build:
+These links always point to the newest verified **v1.3.34** build:
 
 | Platform | Download Link | Format |
 | :--- | :--- | :--- |
-| **Android (Direct Install)** | [Download `favchat-latest.apk` (v1.3.33)](https://github.com/avijit-samanta/FavChat-Releases/releases/latest/download/favchat-latest.apk) | Signed Android APK (`com.favchat.app`) |
-| **iOS (Unsigned IPA / Sideload)** | [Download `favchat-latest.ipa` (v1.3.33)](https://github.com/avijit-samanta/FavChat-Releases/releases/latest/download/favchat-latest.ipa) | Capacitor 9 iOS IPA (`com.favchat.app`) |
+| **Android (Direct Install)** | [Download `favchat-latest.apk` (v1.3.34)](https://github.com/avijit-samanta/FavChat-Releases/releases/latest/download/favchat-latest.apk) | Signed Android APK (`com.favchat.app`) |
+| **iOS (Unsigned IPA / Sideload)** | [Download `favchat-latest.ipa` (v1.3.34)](https://github.com/avijit-samanta/FavChat-Releases/releases/latest/download/favchat-latest.ipa) | Capacitor 9 iOS IPA (`com.favchat.app`) |
 | **Web / PWA** | [Open FavChat in Browser](https://favchat.ai.studio) | Live Progressive Web App |
 | **All Release Notes & Assets** | [View GitHub Releases](https://github.com/avijit-samanta/FavChat-Releases/releases) | Tagged release history |
 
